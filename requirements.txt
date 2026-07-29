@@ -1,0 +1,4 @@
+- Python
+- SymPy (Symbolic Mathematics)
+- NumPy
+- Seaborn (Data Visualization).
